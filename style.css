@@ -1,0 +1,543 @@
+/*
+==================================================
+  Project Name : Personal Portfolio Website
+  Created By  : Ragibur Rahman
+  Profession  : Full Stack Web Developer (MERN Stack)
+  Role        : Website Designer & Developer
+  Copyright   : © 2026 Ragibur Rahman
+==================================================
+*/
+
+/* Start root Color */
+:root{
+   --main-color: #0B132B; 
+   --secondary-color: #1C2541; 
+   --third-color: #E7ECEF;     
+   --fourth-color: #0B132B;    
+   --fifth-color: #E63946;    
+   --text-color: #1A1A1A;      
+}
+/* End root Color */
+
+
+
+/* Start root Font */
+:root{
+   --font-main:"Lato", sans-serif;
+}
+/* End root Font */
+
+
+
+/* Star Tag All Component  */
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;}
+/* End Tag All Component */
+
+
+
+body{
+   font-family: var(--font-main);}
+
+
+
+/* Start All Common CSS */
+    .all-common-effect{
+      background-color: ghostwhite;
+      box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+      margin: 60px 0;
+      padding: 60px 0;
+      
+    }
+    .page-title{
+      background-image: url("imge-7\ bg/bg-imge.jpg");
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      background-attachment: scroll;
+      padding: 50px 0;
+      color: var(--fourth-color);
+      text-align: center;
+    }
+    .page-title h3{
+      font-weight: 800;
+      font-size: 30px;
+    }
+   
+/* End All Common CSS */
+
+
+
+/* Start Header Section */
+.Header-Bg{
+   background-color: var(--main-color);
+   color: var(--third-color);   
+}
+.logo-name-container{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 15px;
+}
+
+.logo{
+   width: 45px;
+   height: 45px;
+   border: 2px solid var(--third-color);
+   border-radius: 50%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-shrink: 0;
+}
+
+.logo img{
+   width: 40px;
+   height: 40px;
+   object-fit: contain;
+   margin: 0;
+   border-radius: 8px;
+}
+
+.my-name{
+   color: var(--third-color);
+}
+
+.my-name:hover{
+   color: var(--fifth-color);
+}
+.Header-Bg a{
+   color: var(--third-color);
+   font-weight: 800;
+}
+.Header-Bg a.active{
+  color: var(--fifth-color) ! important;
+}
+.Header-Bg a:hover{
+   color: var(--fifth-color);
+}
+/* End Header Section */
+
+
+
+/*Start Banner Section*/
+.banner-items{
+   width: 100%;
+   height: auto;
+   object-fit: cover;
+}
+/*End Banner Section*/
+
+
+
+/* Start About Me Section */
+.about-us{
+   padding: 60px 0;
+}
+.my-img{
+   width: 100%;
+   height: 500px;
+   object-fit: cover;
+}
+.about-us h3{
+   color: var(--fourth-color);
+   font-weight: 800;
+   font-size: 30px;
+}
+.about-us p{
+   color: var(--text-color);
+}
+.social-media-icon-container{
+   display: flex;
+   gap: 22px;
+   font-size: 25px;
+   margin-top: 25px;
+}
+
+.social-media-icon-container a {
+   display: inline-flex;
+   align-items: center;
+   justify-content: center;
+   width: 40px;
+   height: 40px;
+   border-radius: 50%;
+   transition: color 0.2s ease-in-out,
+   transform 0.2s ease-in-out,
+   font-size 0.2s ease-in-out,
+   background-color 0.2s ease-in-out;
+}
+
+.social-media-icon-container a:hover {
+   color: #efe8e8;
+   transform: translateY(-5px);
+   background-color: var(--main-color);
+}
+/* End About Me Section */
+
+
+
+/*Start Mission and Vision Section */
+.mission-vision{
+   padding: 60px 0;
+}
+.mission-header h3{
+   text-align: center;
+   font-weight: 900;
+   font-size: 30px;
+   padding: 20px 0;
+   color: var(--fourth-color);
+}
+.mission-vision-card{
+   background-color: var(--third-color);
+   color: var(--text-color);
+   padding: 20px 20px;
+   border-radius: 8px;
+   border: 1px solid var(--secondary-color);
+   height: 100%;
+   margin-top: 15px;
+   margin-bottom: 15px;
+   transition: all 0.2s ease-in-out;
+}
+.mission-vision-card:hover{
+   box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+   transform: translateY(-5px);
+}
+.mission-vision-card p{
+   margin: 0;
+}
+.icon{
+   background-color: var(--secondary-color);
+   color: white;
+   width: 50px;
+   height: 50px;
+   border-radius: 10px;
+   margin-bottom: 10px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+/*End Mission and Vision Section */
+
+
+
+/* Start My Services Section */
+.services-section{
+   padding: 60px 0;
+}
+.section-title h3{
+   text-align: center;
+   font-weight: 900;
+   font-size: 30px;
+   padding: 20px 0;
+   color: var(--fourth-color);
+}
+.services-card{
+   background-color: var(--third-color);
+   color: var(--text-color);
+   text-align: center;
+   padding: 20px;
+   height: 100%;
+   border-radius: 8px;
+   border: 1px solid var(--secondary-color);
+   transition: all 0.2s ease-in-out;
+}
+
+.services-card img{
+   width: 60px;
+   padding: 10px;
+   margin-bottom: 15px;
+   background-color: var(--secondary-color);
+   border-radius: 10px;
+}
+.btn-success {
+    background-color: var(--secondary-color);
+    color: white;
+    border-color: var(--secondary-color);
+}
+
+.btn-success:hover,
+.btn-success:focus,
+.btn-success:active {
+    background-color:  var(--secondary-color) !important;
+    color: white !important;
+    border-color:  var(--secondary-color)!important;
+}
+
+.services-card:hover{
+   box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+   transform: translateY(-5px);
+}
+.services-card strong a{
+   text-decoration: none;
+   color: var(--text-color);
+}
+/* End My Services Section */
+
+
+
+/* Start Client Feedback Section  */
+.client-feedback{
+   padding: 60px 0;
+}
+.client-feedback .card .col-md-4{
+   display: flex;
+}
+
+.client-feedback .card .col-md-4 img{
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+}
+.client-feedback .card{
+   height: 100%;
+   max-width: 100% !important;
+}
+
+.client-feedback .card .row{
+   height: 100%;
+}
+
+.client-feedback .card .col-md-4 img{
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+}
+/* End Client Feedback Section */
+
+
+
+/* Start Skill Information */
+.skill-information{
+   padding: 60px 0;
+}
+/* End Skill Information */
+
+
+
+/* Start Frequently Asked Questions */
+.Frequently-Asked{
+   padding: 60px 0;
+}
+/* End Frequently Asked Questions */
+
+
+
+/* Start Personal Information */
+.Information-card{
+   border: 2px solid var(--fourth-color);
+   padding: 15px;
+}
+.bg-div{
+   background-color: ghostwhite ;
+   box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+   height: 100%;
+   padding: 15px;
+   border-radius: 5px;
+}
+.personal-div{
+   background-color: var(--third-color);
+   padding: 10px;
+   border: 1px solid var(--text-color);
+   border-radius: 5px;
+   line-height: 1.8;
+   gap: 25px;
+   margin-top: 25px;
+}
+.p-last{
+   margin: 0;
+}
+.color-div strong{
+   color: var(--fourth-color);
+}
+.color-div p{
+   color: var(--main-color);
+}
+/* End Personal Information */
+
+
+/* Start Educational Section */
+.education-card{
+   height: 100%;
+   background-color: var(--third-color);
+   color: var(--text-color);
+   text-align: center;
+   padding: 20px;
+   border-radius: 8px;
+   border: 1px solid var(--secondary-color);
+   transition: all 0.2s ease-in-out;
+}
+.education-card:hover{
+   box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+   transform: translateY(-5px);
+}
+
+.sp-1{
+   background-color: var(--fifth-color);
+   color: var(--third-color);
+   padding: 5px 10px;
+   border-radius: 8px;
+   font-weight: 900;
+}
+.sp-2{
+   background-color: var(--fifth-color);
+   color: var(--third-color);
+   padding: 5px 10px;
+   border-radius: 8px;
+   font-weight: 900;
+}
+.sp-3{
+   background-color: var(--fifth-color);
+   color: var(--third-color);
+   padding: 5px 10px;
+   border-radius: 8px;
+   margin-top: 5px;
+   font-weight: 900;
+}
+.h-1{
+  font-weight: 900;
+  color: var(--main-color);
+  margin-top: 8px;
+}
+.h-2{
+  font-weight: 900;
+  color: var(--main-color);
+  margin-top: 8px;
+}
+.h-3{
+  font-weight: 900;
+  color: var(--main-color);
+  margin-top: 8px;
+}
+
+/* End Educational Section */
+
+
+
+/* Start Traning and Certifications Section*/
+.training-and-Certifications-card{
+   background-color: var(--third-color);
+   color: var(--text-color);
+   text-align: center;
+   padding: 20px;
+   height: 100%;
+   border-radius: 8px;
+   border: 1px solid var(--secondary-color);
+   transition: all 0.2s ease-in-out;
+}
+.training-and-Certifications-card:hover{
+   box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+   transform: translateY(-5px);}
+/* End Traning and Certifications Section*/
+
+
+
+/* Working Experience  */
+.Warning-and-experience-card{
+   background-color: var(--third-color);
+   color: var(--text-color);
+   text-align: center;
+   padding: 20px;
+   height: 100%;
+   border-radius: 8px;
+   border: 1px solid var(--secondary-color);
+   transition: all 0.2s ease-in-out;
+}
+.Warning-and-experience-card:hover{
+   box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+   transform: translateY(-5px);}
+.ex-h-1{
+   color: var(--third-color);
+   font-weight: 900;
+   background-color: var(--main-color);
+   width: fit-content;
+   margin: 0 auto;
+   margin-bottom: 7px;
+   padding: 4px 10px;
+   border-radius: 8px;
+}
+.ex-h-2{
+   color: var(--third-color);
+   font-weight: 900;
+   background-color: var(--main-color);
+   width: fit-content;
+   margin: 0 auto;
+   margin-bottom: 7px;
+   padding: 4px 10px;
+   border-radius: 8px;
+}
+.ex-h-3{
+  color: var(--third-color);
+   font-weight: 900;
+   background-color: var(--main-color);
+   width: fit-content;
+   margin: 0 auto;
+   margin-bottom: 7px;
+   padding: 4px 10px;
+   border-radius: 8px;
+}
+.ex-sp-1{
+   color: var(--fourth-color);
+}
+.ex-sp-2{
+   color: var(--secondary-color);
+}
+.ex-sp-3{
+   color: var(--fourth-color);
+}
+/* End Workihng Experience */
+
+
+
+/* Direct Contact Information Section */
+.contact-card{
+   background-color: var(--third-color);
+   color: var(--text-color);
+   text-align: center;
+   padding: 20px;
+   height: 100%;
+   border-radius: 8px;
+   border: 1px solid var(--secondary-color);
+   transition: all 0.2s ease-in-out;}
+.contact-card img{
+   width: 60px;
+   padding: 10px;
+   margin-bottom: 15px;
+   background-color: var(--secondary-color);
+   border-radius: 10px;
+}
+.contact-card:hover{
+   box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+   transform: translateY(-5px);}
+.contact-card a{
+   text-decoration: none;
+   color: var(--text-color);
+}
+.form-card{
+   background-color: var(--secondary-color);
+   padding: 25px;
+   border-radius: 8px;
+  box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+}
+
+.mb-3 label{
+   font-weight: 800;
+   color: var(--third-color);
+}
+/* End Direct Contact Information Section */
+
+
+/* Start Footer Section */
+.footer{
+   background-color: var(--main-color);
+   color: var(--third-color);
+   padding: 20px 0;
+   align-items: center;
+}
+.footer p{
+  margin: 0;
+  font-weight: 700;
+  text-align: center;
+}
+/* End Footer Section */
